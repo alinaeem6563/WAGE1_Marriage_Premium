@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  lwage   R-squared:                       0.424
+Model:                            OLS   Adj. R-squared:                  0.417
+Method:                 Least Squares   F-statistic:                     63.63
+Date:                Fri, 04 Dec 2026   Prob (F-statistic):           4.53e-59
+Time:                        15:50:24   Log-Likelihood:                -268.44
+No. Observations:                 526   AIC:                             550.9
+Df Residuals:                     519   BIC:                             580.7
+Df Model:                           6                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.3878      0.102      3.790      0.000       0.187       0.589
+sfemale       -0.0967      0.057     -1.684      0.093      -0.210       0.016
+mfemale       -0.1202      0.058     -2.074      0.039      -0.234      -0.006
+mmale          0.2921      0.055      5.273      0.000       0.183       0.401
+educ           0.0835      0.007     12.175      0.000       0.070       0.097
+exper          0.0032      0.002      1.912      0.056   -8.74e-05       0.006
+tenure         0.0157      0.003      5.370      0.000       0.010       0.021
+==============================================================================
+Omnibus:                       14.767   Durbin-Watson:                   1.774
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               29.522
+Skew:                           0.071   Prob(JB):                     3.88e-07
+Kurtosis:                       4.152   Cond. No.                         153.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
